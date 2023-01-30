@@ -5,7 +5,6 @@ How to copy the file content without show it in your screen:
 UBUNTU 22.04
 
 `sudo apt install xclip`
-`sudo apt install xsel `
 
 edit .bashrc and add aliases
 
