@@ -11,6 +11,7 @@ edit .bashrc and add aliases
 using pbcopy and pbpaste to copy or paste the file content:
 
 `alias pbcopy='xclip -selection clipboard'`
+
 `alias pbpaste='xclip -selection clipboard -o'`
 
 how to use it? well..
