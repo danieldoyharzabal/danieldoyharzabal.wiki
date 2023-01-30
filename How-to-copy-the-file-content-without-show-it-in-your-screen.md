@@ -1,6 +1,4 @@
-# Welcome to Daniel's wiki!
-
-How to copy the file content without show it in your screen: 
+# How to copy the file content without show it in your screen: 
 
 UBUNTU 22.04
 
